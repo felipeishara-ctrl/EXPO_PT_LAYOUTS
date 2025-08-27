@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EXPO PT — 2º EM A/B — Impacto na Biodiversidade</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header header-sticky">
+  <div class="container header-row">
+    <!-- Marca / logo -->
+    <a class="brand" href="../site-principal-exemplo/index.html">
+      <span class="brand-text">EXPO PT</span>
+    </a>
+
+    <!-- Botão do menu (só aparece no mobile) -->
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+      <span class="hamburger" aria-hidden="true"></span>
+      <span class="sr-only">Abrir menu</span>
+    </button>
+
+    <!-- Navegação principal -->
+    <nav id="primary-nav" class="top-nav" role="navigation">
+      <a href="index.html#sobre">Sobre</a>
+      <a href="index.html#convite">Convite</a>
+      <a href="index.html#subtemas">Salas & Subtemas</a>
+      <a class="btn btn-nav" href="../site-principal-exemplo/index.html#subtemas">Ver páginas</a>
+    </nav>
+  </div>
+</header>
+
+
+  <!-- MAIN -->
+  <main class="site-main">
+    <div class="container">
+
+      <!-- INTRO / HERO -->
+      <section id="intro" class="bloco hero destaque">
+        <div class="hero-col">
+          <h2>🧊 Impacto na Biodiversidade do Planeta</h2>
+          <p>
+            O derretimento acelerado das geleiras muda habitats inteiros e desequilibra cadeias alimentares.
+            Menos gelo → menos algas sob o gelo → menos krill → menos alimento para peixes, aves e mamíferos marinhos.
+          </p>
+
+          <!-- Destaques rápidos -->
+          <ul class="pills">
+            <li>📉 Redução de gelo marinho</li>
+            <li>🦐 Queda do krill</li>
+            <li>🐧 Rotas de aves alteradas</li>
+            <li>🐻‍❄️ Predadores com menos plataforma de caça</li>
+          </ul>
+
+          <a class="btn" href="#convite-sala">Quero visitar a sala →</a>
+        </div>
+
+        <!-- Imagem opcional do tema -->
+        <figure class="hero-col hero-media">
+          <img src="img/tema-biodiversidade.jpg" alt="Imagem ilustrativa sobre biodiversidade em regiões polares">
+        </figure>
+      </section>
+
+      <!-- CARDS DE CONTEÚDO (curiosidades/destaques) -->
+      <section id="destaques" class="bloco">
+        <h2>🌍 Curiosidades & Destaques</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>🧬 Berçário sob o gelo</h3>
+            <p>Algas microscópicas crescem na face inferior do gelo. Quando o gelo diminui, a base da cadeia trófica perde estabilidade.</p>
+          </article>
+
+          <article class="card">
+            <h3>🌊 Água doce no oceano</h3>
+            <p>O derretimento altera a salinidade e correntes, mudando “endereços” onde a vida marinha encontra alimento.</p>
+          </article>
+
+          <article class="card">
+            <h3>🔁 Fenologia em descompasso</h3>
+            <p>Espécies ajustam migração/reprodução e podem perder o “timing” do pico de alimento.</p>
+          </article>
+
+          <article class="card">
+            <h3>🐻‍❄️ Plataforma de caça</h3>
+            <p>Ursos polares usam gelo para caçar focas. Com menos gelo, gastam mais energia em longas distâncias.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- LINHA DO TEMPO (exemplo de seção criativa) -->
+      <section id="linha-do-tempo" class="bloco">
+        <h2>🗓️ Linha do Tempo — Efeitos em Cascata</h2>
+        <ol class="timeline">
+          <li>
+            <span class="tag">Antes</span>
+            <p>Invernos com maior cobertura de gelo → alta produção de algas sob o gelo.</p>
+          </li>
+          <li>
+            <span class="tag">Mudança</span>
+            <p>Menos gelo e derretimento precoce → menor abundância de krill e alterações na salinidade.</p>
+          </li>
+          <li>
+            <span class="tag">Depois</span>
+            <p>Peixes, aves e mamíferos encontram menos alimento e mudam rotas/épocas — risco de colapso local.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- GRÁFICO (imagem ilustrativa; depois você pode trocar pelo gráfico real) -->
+      <section id="grafico" class="bloco">
+        <h2>📊 Extensão do Gelo Marinho — Visão Geral</h2>
+        <figure class="media">
+          <img src="img/grafico-gelo-placeholder.jpg" alt="Gráfico ilustrativo sobre extensão de gelo marinho nos últimos anos">
+          <figcaption class="credito">Coloque aqui a fonte do gráfico (ex.: NSIDC/NASA/ONU). Mantenha os créditos.</figcaption>
+        </figure>
+        <p class="nota">Dica: troque a imagem por um gráfico real e cite a fonte/licença.</p>
+      </section>
+
+      <!-- CONVITE / SIDEBAR -->
+      <section id="convite-sala" class="bloco destaque">
+        <h2>🎟️ Visite a nossa sala</h2>
+        <div class="convite">
+          <div class="convite-texto">
+            <p>
+              Venha explorar uma teia alimentar interativa, comparar imagens “antes/depois” e descobrir como pequenas
+              mudanças no gelo afetam toda a vida do Ártico e Antártica.
+            </p>
+
+            <ul class="lista-infos">
+              <li>📅 <strong>Data:</strong> ____ / ____ / 2025</li>
+              <li>⏰ <strong>Horário:</strong> ___h às ___h</li>
+              <li>📍 <strong>Local:</strong> Escola ___ — Sala do 2º EM A/B</li>
+            </ul>
+
+            <div class="projeto-sala">
+              <h3>🧪 Sobre o projeto da sala</h3>
+              <p>(Reservado) Linha do tempo visual ligando cobertura de gelo, krill e aves marinhas + maquetes simples das cadeias polares. Texto final será atualizado perto do evento.</p>
+            </div>
+          </div>
+
+          <figure class="foto-turma">
+            <img src="img/foto-turma-placeholder.jpg" alt="Foto da turma 2º EM A/B">
+            <figcaption class="credito">2º EM A/B — Equipe responsável</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+   <div class="container">
+     <small class="copyright">
+       © 2025 EXPO PT — Desenvolvido por
+       <ul class="dev-list" aria-label="Desenvolvedores">
+         <li>Lívia Antenucci Rocha</li>
+         <li>Isabele Ferreira de Lemos</li>
+       </ul>
+       . Todos os direitos reservados.
+     </small>
+   </div>
+ </footer>
+ 
+ 
+</body>
+</html>

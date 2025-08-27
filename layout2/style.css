@@ -1,0 +1,123 @@
+/* 1) BASE/RESET */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #1b1b1b;
+  /* Sticky footer: empilha header/main/footer em coluna */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 2) CONTAINER CENTRAL
+      Mantém o conteúdo com largura confortável e centralizado. */
+.container {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;  /* gutter lateral */
+  padding-right: 16px;
+}
+
+/* 3) HEADER (faixa superior) */
+.site-header {
+  background: #f2f2f2;
+  padding: 12px 16px;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* 4) MAIN (miolo) — vira 2 colunas via .container */
+.site-main {
+  /* ocupa o espaço livre entre header e footer */
+  flex: 1 0 auto;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+/* Grid de 2 colunas (flex) apenas dentro do container do main */
+.site-main .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;                 /* espaço entre colunas/seções */
+}
+
+/* Blocos visuais reutilizáveis */
+.bloco {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 16px;
+  background: #fff;
+  margin-bottom: 16px;       /* respiro vertical extra */
+}
+
+.destaque {
+  border-color: #cfe8ff;
+  background: #f6fbff;
+}
+
+/* Coluna da ESQUERDA (conteúdo principal): intro + grafico */
+#intro,
+#grafico {
+  flex: 1 1 520px;           /* cresce e encolhe; base ~520px */
+  min-width: 320px;          /* não fica estreito demais */
+}
+
+/* Coluna da DIREITA (SIDEBAR): convite da sala */
+#convite-sala {
+  flex: 0 1 360px;           /* largura preferida ~360px */
+  min-width: 300px;
+}
+
+/* Conteúdo interno do convite (empilhado) */
+#convite-sala .convite {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.foto-turma { margin: 0; }
+.foto-turma img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Mídia/Gráfico dentro do bloco #grafico */
+.media { margin: 0; }
+.media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.credito {
+  font-size: 12px;
+  color: #555;
+  margin-top: 6px;
+}
+.credito a { text-decoration: underline; }
+
+/* 5) FOOTER (rodapé) */
+.site-footer {
+  background: #f2f2f2;
+  padding: 12px 16px;
+}
+
+/* 6) LINKS (estilo simples e legível) */
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* 7) RESPONSIVO — empilha as colunas no mobile */
+@media (max-width: 900px) {
+  #intro, #grafico, #convite-sala { flex: 1 1 100%; }
+}

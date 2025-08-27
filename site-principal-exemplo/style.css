@@ -1,0 +1,68 @@
+/* ========= PÁGINA PRINCIPAL (index) ========= */
+
+/* Cabeçalho com links simples */
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.top-nav a { text-decoration: none; margin-left: 12px; }
+.top-nav a:hover { text-decoration: underline; }
+
+/* HERO (bloco de boas-vindas) */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #f7fbff;
+  border: 1px solid #e5f0ff;
+}
+.hero-text p { margin-bottom: 12px; }
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background: #2a6df4;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn:hover { filter: brightness(0.95); }
+
+/* CONVITE PRINCIPAL (sidebar-like dentro do bloco) */
+.convite-principal {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.convite-principal .convite-txt { flex: 2 1 360px; }
+.convite-principal .convite-foto { flex: 1 1 320px; margin: 0; }
+.convite-principal .convite-foto img { width: 100%; display: block; border-radius: 10px; }
+.lista-infos { margin: 8px 0 12px; padding-left: 18px; }
+
+/* CARDS DE SALAS (redirecionamentos) */
+.cards-salas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.card-sala {
+  flex: 1 1 260px;           /* cresce/encolhe; base ~260px */
+  min-width: 220px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 14px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+.card-sala:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,.06);
+}
+.card-8 { background: #f8f8ff; border-color: #dcdcff; }
+
+/* Ajustes responsivos */
+@media (max-width: 800px) {
+  .convite-principal { flex-direction: column; align-items: stretch; }
+  .top-nav a { margin-left: 8px; }
+}
